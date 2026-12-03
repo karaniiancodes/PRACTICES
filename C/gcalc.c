@@ -1,17 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int m, e, k, p, b,c,tot;
-float  average, perc;
-char g;
 
-int total(int u, int v, int w, int x, int y, int z);
-float avr(float x);
-float percent(int x);
-char grade(int m);
 
 int main()
 {
+    int m, e, k, p, b,c,tot;
+    float  average, perc;
+    char g;
+
+    int total(int u, int v, int w, int x, int y, int z);
+    float avr(float x);
+    float percent(int x);
+    char grade(int m);
+
     printf("Enter Your Marks\n");
     printf("Mathematics:");
     scanf("%d", &m);
